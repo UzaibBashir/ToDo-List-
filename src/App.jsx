@@ -8,7 +8,7 @@ function App() {
   
   return (
     
-    <div className='m-2 mx-50'>
+    <div className='mx-auto my-2 w-full max-w-5xl px-3 sm:px-4'>
       <Navbar/>
       <Body/>
       <Footer/>
